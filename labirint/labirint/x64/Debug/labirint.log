@@ -1,0 +1,17 @@
+﻿  labirint.cpp
+C:\Users\sahsa\source\repos\labirint\labirint\labirint.cpp(210,21): warning C4244: инициализация: преобразование "double" в "int", возможна потеря данных
+C:\Users\sahsa\source\repos\labirint\labirint\labirint.cpp(276,56): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+C:\Users\sahsa\source\repos\labirint\labirint\labirint.cpp(276,38): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+C:\Users\sahsa\source\repos\labirint\labirint\labirint.cpp(285,69): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+C:\Users\sahsa\source\repos\labirint\labirint\labirint.cpp(285,38): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+C:\Users\sahsa\source\repos\labirint\labirint\labirint.cpp(292,69): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+C:\Users\sahsa\source\repos\labirint\labirint\labirint.cpp(292,30): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+C:\Users\sahsa\source\repos\labirint\labirint\labirint.cpp(397,58): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+C:\Users\sahsa\source\repos\labirint\labirint\labirint.cpp(547,49): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\sahsa\source\repos\labirint\labirint\labirint.cpp(640,49): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\sahsa\source\repos\labirint\labirint\labirint.cpp(1023,72): warning C4267: аргумент: преобразование из "size_t" в "_Ty"; возможна потеря данных
+C:\Users\sahsa\source\repos\labirint\labirint\labirint.cpp(1023,72): warning C4267:         with
+C:\Users\sahsa\source\repos\labirint\labirint\labirint.cpp(1023,72): warning C4267:         [
+C:\Users\sahsa\source\repos\labirint\labirint\labirint.cpp(1023,72): warning C4267:             _Ty=int
+C:\Users\sahsa\source\repos\labirint\labirint\labirint.cpp(1023,72): warning C4267:         ]
+  labirint.vcxproj -> C:\Users\sahsa\source\repos\labirint\x64\Debug\labirint.exe
